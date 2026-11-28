@@ -1,0 +1,10 @@
+1、RoamControl-0.9.9-Build105.ipa,苹果商店已经下架，侧载安装 。（Roam Control最省事）
+
+
+2、iap2loc-windows-x64-bundled（无密钥方式连接）.exe，windows桌面端配合。
+
+
+3、catgo.apk，安卓手机端配合使用。
+
+
+1、2、3均为独立操作。
